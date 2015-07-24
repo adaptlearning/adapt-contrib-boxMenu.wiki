@@ -1,4 +1,4 @@
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-learning-logo.jpg" alt="adapt logo">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo_208x200.gif" alt="adapt logo">
 
 ###Getting Started
 * [Framework in Five Minutes](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes)

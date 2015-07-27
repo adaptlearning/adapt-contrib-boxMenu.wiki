@@ -1,4 +1,4 @@
-#adapt-contrib-boxmenu
+#Box Menu
 
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 

@@ -1,5 +1,5 @@
 ##Usage  
-+Use the **Box Menu** when you require a flexible menu for a course with very different topics.
+* Use the **Box Menu** when you require a flexible menu for a course with very different topics.
 
 ###Layouts
 Menu items are 50% width by meaning the typical layout is two menu item boxes side by side.

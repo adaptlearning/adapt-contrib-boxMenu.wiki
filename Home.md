@@ -6,7 +6,7 @@
 
 Menu choices are framed within a box element and arranged in a grid. **Box Menu** allows you to direct the learner to either further menus (sub menus) or to one or more pages of content. The **Box Menu** default is show a title, an image, some body text, duration, a progress indicator and a link button.  
 
-[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-boxmenu/wiki/Usage-and-Tips)  
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-boxmenu/wiki/Usage-and-Tips)  
  
 ##Installation
 

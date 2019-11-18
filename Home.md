@@ -23,7 +23,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ## Uninstallation  
 
 The Adapt framework does not allow the installation of more than one menu at a time. In order to replace **Box Menu** it must be uninstalled. With the root of your framework installation as your current working directory, run the following command:  
-`adapt uninstall adapt-contrib-boxmenu`  
+`adapt uninstall adapt-contrib-boxMenu`  
 
 ## Settings  
 
